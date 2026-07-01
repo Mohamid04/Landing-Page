@@ -1,0 +1,376 @@
+.body{
+    background-color: black;
+}
+.part1{
+    justify-content: space-between;
+    align-items: center;
+    display: flex;
+    font-size: 20px;
+    /* width: 100%; */
+    padding-left: 50px;
+    padding-right: 70px;
+    padding-top: 20px;
+    padding-bottom: 20px;
+    background-color: rgb(255, 255, 255);
+    color: black;
+}
+
+.part2{
+    gap: 70px;
+    color: rgb(0, 0, 0);
+    text-align: center;
+    display: flex;
+    justify-content:flex-start;
+    align-items: center;
+}
+.part2 a{
+    color: rgb(0, 0, 0);
+}
+.hero{
+    /* margin-top: 35px; */
+    background-color: #000000;
+    height: 700px;
+    width: 100%;
+    /* height: 1000px; */
+    justify-content: space-between;
+    display: flex;
+    align-items: center;
+}
+.hero1{
+
+    font-size: 10px;
+    background-color: rgb(0, 0, 0);
+    width: 50%;
+    color: white;
+    padding-left: 39px;
+}
+.hero1 button{
+    display: inline;
+    margin-top: 35px;
+    width: 200px;
+    padding: 15px 35px;
+    background-color: #000000;
+    color: #ffffff;
+    font-size: 18px;
+    font-weight: 600;
+    text-decoration: none;
+    border-radius: 50px;
+    border: 2px solid aqua;
+    transition: all 0.3s ease;
+    cursor: pointer;
+}
+.into1{
+    padding-left: 20px;
+    font: 34px;
+}
+.hero1 h1{
+    font-size: 50px;
+    padding-left: 10px;
+    color: aqua;
+}
+
+.hero1 p{
+    font-size: 20px;
+    padding-left: 10px;
+}
+
+.hero2{
+    height: 500px;
+    width: 50%;
+    background-color: aqua;
+    background-image: url(hero.webp);
+    justify-items: center;
+    background-position: center;
+    background-size: cover;
+}
+.intro2{
+    line-height: 1.4;
+}
+
+
+/* .services h3{
+    color: aqua;
+    font-size: 24px;
+    margin-bottom: 20px;
+} */
+
+/* .services p{
+    font-size: 17px;
+    line-height: 1.7;
+    color: #000000;
+} */
+
+/* .services:hover{
+    transform: translateY(-8px);
+    border-color: rgb(0, 0, 0);
+    box-shadow: 0 10px 25px rgba(0,255,255,.25);
+} */ */
+
+.service{
+    background:#000000;
+    padding:80px 8%;
+    
+}
+
+.service h2{
+    color:#020101;
+    text-align:center;
+    font-size:42px;
+    margin-bottom:60px;
+}
+
+.service-container{
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:35px;
+    margin-bottom: 50px;
+}
+
+.service-card{
+    background:rgb(0, 0, 0);
+    border-radius:20px;
+    padding:30px;
+    min-height:380px;
+
+    display:flex;
+    flex-direction:column;
+    transition:.3s;
+}
+
+.service-card:hover{
+    transform:translateY(-8px);
+    box-shadow:0 15px 30px rgba(0,255,255,.2);
+}
+
+.service-card img{
+    width:65px;
+    height:65px;
+    margin-bottom:25px;
+}
+
+.service-card h3{
+    font-size:30px;
+    margin-bottom:20px;
+    color:#bfc3ce;
+}
+
+.service-card p{
+    color:#8d8b8b;
+    font-size:18px;
+    line-height:1.8;
+    margin-bottom:auto;
+}
+
+.service-card button{
+    width:160px;
+    padding:15px;
+    margin-top:35px;
+    background:aqua;
+    color:#000000;
+    border:none;
+    border-radius:8px;
+    font-size:18px;
+    cursor:pointer;
+    transition:.3s;
+}
+
+.service-card button:hover{
+    background:aqua;
+    color:#000;
+}
+
+.about{
+    margin-top: 10px;
+    padding-top: 10px;
+    font-size: 42px;
+    text-align: center;
+    background-color: #000;
+    color: white;
+    height: 900px;
+    
+}
+.about h2{
+    color: white;
+    font-size: 42px;
+}
+.about1{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: rgb(0, 0, 0);
+}
+.aboutimg{
+    background-image: url(Team.jpg);
+    width: 100%;
+    height: 700px;
+    background-position: center;
+    background-size: cover;
+}
+.abouttext{
+    align-items: flex-start;
+    text-align:left;
+    width: 100%;
+    padding-left: 30px;
+    
+}
+.abouttext h3{
+    font-size: 25px;
+    color: aqua;
+}
+
+.abouttext h4{
+    font-size: 25px;
+}
+.abouttext p{
+    font-size: 20px;
+    line-height: 1.8;
+    padding-right: 30px;
+}
+.abouttext button{
+    display: inline-block;
+    margin-top: 35px;
+    width: 160px;
+    padding: 12px 20x;
+    background-color: #000000;
+    color: #ffffff;
+    font-size: 18px;
+    font-weight: 600;
+    text-decoration: none;
+    border-radius: 50px;
+    border: 2px solid aqua;
+    transition: all 0.3s ease;
+    cursor: pointer;
+}
+
+.abouttext ul{
+    font-size: 20px;
+    line-height: 1.8;
+}
+
+.contact{
+    width: 100%;
+    height: 500px; 
+    margin: 80px auto; 
+    /* padding-left: 20px; */
+    
+     /* padding: 60px 30px; */
+
+    background: #030712;
+    border-radius: 30px;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    color: white;
+}
+
+.contactme h2{
+    background-color: #030712;
+    font-size: 100px;
+    line-height: 0.9;
+    font-weight: 700;
+    color: white;
+    width: 100%;
+    padding-left: 40px;
+}
+
+form{
+    background:#ffffff;
+    padding:35px;
+    /* border-radius:15px; */
+    border-top-right-radius: 15px;
+    border-bottom-right-radius: 15px;
+    box-shadow:0 10px 30px rgba(0,0,0,0.08);
+}
+
+input,
+textarea{
+    width:100%;
+    padding:15px;
+    margin-bottom:20px;
+    border:1px solid #ddd;
+    border-radius:8px;
+    outline:none;
+    font-size:16px;
+}
+
+input:focus,
+textarea:focus{
+    border-color:#2563eb;
+}
+
+textarea{
+    resize:none;
+}
+
+button{
+    width:100%;
+    padding:15px;
+    background:#2563eb;
+    color:white;
+    border:none;
+    border-radius:8px;
+    font-size:17px;
+    cursor:pointer;
+    transition:.3s;
+}
+
+button:hover{
+    background:#1d4ed8;
+}
+
+footer{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding-left: 15px;
+    padding-right: 15px;
+    height: 250px;
+    width: 70%;
+    margin-left: 270px;
+
+}
+.footer1{
+    line-height: 1.8;
+    font-size: 20px;
+}
+.footer2{
+    display: grid;
+    line-height: 1.8;
+    font-size: 20px;
+}
+.footer2 a{
+    color: black;
+}
+.footer3{
+    display: grid;
+    line-height: 1.8;
+    color: black;
+    margin-top: -30px;
+    font-size: 20px;
+}
+.footer3 a{
+    color: black
+    ;
+    font-size: 20px;
+}
+
+.footer4{
+    align-items:center;
+    margin-top: -135px;
+    font-size: 20px;
+    
+
+}
+.footer4 a{
+    color: black;
+    font-size: 32px;
+}
+.copy{
+    text-align: center;
+    background-color: black;
+    color: white;
+    padding: 10px 0;
+    margin-top: 30px;
+}
